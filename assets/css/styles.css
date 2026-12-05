@@ -2044,9 +2044,28 @@ button {
     font-size: 2rem;
   }
 
-  .hero__chip--a,
+  .hero__stage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .hero__logo-card {
+    grid-column: 1 / -1;
+  }
+
+  .hero__chip {
+    position: relative;
+    inset: auto;
+    min-width: 0;
+    justify-content: center;
+    padding: 8px;
+    animation: none;
+  }
+
   .hero__chip--c {
-    display: none;
+    grid-column: 1 / -1;
+    justify-self: center;
   }
 
   .hero__cta {
