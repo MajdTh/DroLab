@@ -51,7 +51,15 @@
     var raw = String(contact.phone || "").replace(/[^\d+]/g, "");
     return "tel:" + raw;
   }
-
+   
+  function socialLink(value) {
+   var v = String(value || "").trim();
+   if (!v) return "";
+   if (/^https?:\/\//i.test(v)) return v;
+   if (/^[a-z][a-z0-9+.-]*:/i.test(v)) return "";
+   return "https://" + v.replace(/^\/+/, "");
+  }
+   
   /* ---------- الوقت والتاريخ ---------- */
   function nowInLabTZ() {
     try {
@@ -323,6 +331,20 @@
       var el = $(sel);
       if (el) el.setAttribute("href", mapUrl);
     });
+
+    [
+      { sel: "#instagramBtn", url: socialLink(contact.instagram) },
+      { sel: "#facebookBtn", url: socialLink(contact.facebook) }
+    ].forEach(function (s) {
+      var el = $(s.sel);
+      if (!el) return;
+      if (s.url) {
+        el.setAttribute("href", s.url);
+        el.hidden = false;
+      } else {
+        el.hidden = true;
+      }
+    });  
 
     $$("[data-wa]").forEach(function (el) {
       el.setAttribute("href", waLink(el.getAttribute("data-wa-msg") || "مرحباً درو لاب"));
