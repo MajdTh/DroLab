@@ -143,6 +143,7 @@ button {
   transition: transform 0.2s ease, box-shadow 0.25s ease, background 0.25s ease,
     color 0.25s ease, border-color 0.25s ease;
   white-space: nowrap;
+  background-origin: border-box;
 }
 
 .btn:active {
@@ -215,6 +216,7 @@ button {
 /* Social buttons: Instagram / Facebook */
 .btn--instagram {
   background: linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%);
+  background-origin: border-box;
   color: #fff;
   box-shadow: 0 12px 26px rgba(214, 41, 118, 0.3);
 }
