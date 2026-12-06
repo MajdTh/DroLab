@@ -367,7 +367,7 @@
     if (text) text.textContent = offer.description || "";
 
     var count = $("#offerCount");
-    if (count) count.textContent = String((offer.items || []).length);
+    if (count) count.textContent = String(offer.count != null ? offer.count : (offer.items || []).length);
 
     var tests = $("#offerTests");
     if (tests) {
