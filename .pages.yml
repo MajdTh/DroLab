@@ -1,0 +1,194 @@
+# ============================================================
+# DroLab — Pages CMS configuration
+# يفتح المحرر على https://app.pagescms.org
+# كل ما هنا يحدد الحقول التي يمكن تعديلها في لوحة التحكم.
+# ============================================================
+
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  # ---------------- بيانات الموقع ----------------
+  - name: site
+    label: بيانات الموقع
+    type: file
+    path: content/site.json
+    operations: false
+    fields:
+      - name: brand
+        label: الهوية والعنوان
+        type: object
+        fields:
+          - { name: nameAr, label: الاسم بالعربية, type: string }
+          - { name: nameEn, label: الاسم بالإنجليزية, type: string }
+          - { name: slogan, label: الشعار النصي, type: string }
+          - { name: tagline, label: الوصف القصير, type: string }
+          - { name: heroTitle, label: عنوان الواجهة, type: string, required: true, description: آخر كلمة تُلوّن تلقائياً }
+          - { name: heroText, label: نص الواجهة, type: text, required: true }
+          - name: heroBadges
+            label: شارات الواجهة
+            type: string
+            list: true
+
+      - name: contact
+        label: بيانات التواصل
+        type: object
+        fields:
+          - { name: phone, label: الهاتف, type: string, required: true }
+          - { name: phoneDisplay, label: الهاتف للعرض, type: string }
+          - { name: whatsapp, label: واتساب (أرقام فقط), type: string, required: true }
+          - { name: address, label: العنوان, type: string }
+          - { name: city, label: المدينة, type: string }
+          - { name: mapUrl, label: رابط الخريطة, type: string }
+          - { name: email, label: البريد الإلكتروني, type: string }
+          - { name: instagram, label: إنستغرام, type: string }
+          - { name: facebook, label: فيسبوك, type: string }
+
+  # ---------------- ساعات الدوام ----------------
+  - name: hours
+    label: ساعات الدوام
+    type: file
+    path: content/hours.json
+    operations: false
+    fields:
+      - { name: timezone, label: المنطقة الزمنية, type: string, hidden: true }
+      - { name: note, label: ملاحظة الدوام, type: string }
+      - name: days
+        label: أيام الأسبوع
+        type: object
+        fields:
+          - name: sunday
+            label: الأحد
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+          - name: monday
+            label: الاثنين
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+          - name: tuesday
+            label: الثلاثاء
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+          - name: wednesday
+            label: الأربعاء
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+          - name: thursday
+            label: الخميس
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+          - name: friday
+            label: الجمعة
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+          - name: saturday
+            label: السبت
+            type: object
+            fields:
+              - { name: closed, label: مغلق, type: boolean }
+              - name: ranges
+                label: الفترات
+                type: object
+                list: true
+                fields:
+                  - { name: from, label: من, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+                  - { name: to, label: إلى, type: string, pattern: '^([01]\d|2[0-3]):[0-5]\d$' }
+
+  # ---------------- العرض المميز ----------------
+  - name: offer
+    label: العرض المميز
+    type: file
+    path: content/offer.json
+    operations: false
+    fields:
+      - { name: active, label: مفعّل, type: boolean, description: اختر لا لإخفاء قسم العرض بالكامل }
+      - { name: eyebrow, label: الشارة, type: string }
+      - { name: title, label: العنوان, type: string }
+      - { name: subtitle, label: العنوان الفرعي, type: string }
+      - { name: description, label: الوصف, type: text }
+      - { name: count, label: عدد الفحوصات, type: string, description: اتركه فارغاً للحساب التلقائي }
+      - { name: cta, label: نص زر الحجز, type: string }
+      - { name: whatsappMessage, label: رسالة واتساب, type: string }
+      - name: items
+        label: الفحوصات
+        type: object
+        list: true
+        fields:
+          - { name: group, label: المجموعة, type: string }
+          - { name: items, label: الفحوصات, type: string }
+
+  # ---------------- الباقات ----------------
+  - name: packages
+    label: الباقات
+    type: file
+    path: content/packages.json
+    list: true
+    operations: false
+    fields:
+      - { name: name, label: اسم الباقة, type: string, required: true }
+      - { name: badge, label: الشارة, type: string, description: اتركها فارغة لإخفاء الشارة }
+      - { name: featured, label: مميزة, type: boolean, description: الباقة المميزة تظهر بإطار وردي }
+      - name: icon
+        label: الأيقونة
+        type: select
+        options:
+          values: [drop, shield, activity, heart]
+      - { name: price, label: السعر, type: string, description: أرقام فقط — تُضاف د.أ تلقائياً }
+      - { name: oldPrice, label: السعر قبل الخصم, type: string }
+      - { name: description, label: الوصف, type: text }
+      - name: tests
+        label: الفحوصات
+        type: object
+        list: true
+        fields:
+          - { name: group, label: المجموعة, type: string }
+          - { name: items, label: الفحوصات, type: string }
