@@ -5,7 +5,9 @@
 (function () {
   "use strict";
 
-  var data = window.DroLab.defaults();
+  /* المحتوى يُحمَّل من assets/js/content-data.js (مولَّد من content/*.json)
+     ويُستخدم defaults فقط كاحتياط عند فتح الموقع محلياً بدون تشغيل البناء. */
+  var data = window.DROLAB_DATA || (window.DroLab ? window.DroLab.defaults() : {});
   var contact = data.contact;
   var tz = (data.hours && data.hours.timezone) || "Asia/Amman";
 
@@ -529,7 +531,7 @@
   }
 
   function init() {
-    /* اعرض المحتوى الافتراضي فوراً، ثم حدّثه من Google Sheets عند توفره */
+    /* المحتوى موجود مسبقاً في content-data.js — عرض واحد فقط بدون أي جلب */
     applyData(data);
     setupHeader();
 
@@ -537,19 +539,12 @@
       renderStatus();
       renderHours();
     }, 60000);
-
-    if (window.DroLab && typeof window.DroLab.loadRemote === "function") {
-      window.DroLab.loadRemote()
-        .then(function (remote) {
-          if (remote) applyData(remote);
-        })
-        .catch(function () {
-          /* تعذّر الاتصال بالجدول — يبقى المحتوى الافتراضي */
-        });
-    }
   }
 
-  if (document.readyState === "loading") {
+  /* السكربت في نهاية body، لذا كل العناصر جاهزة ويمكن العرض قبل أول paint */
+  if (document.getElementById("packagesGrid")) {
+    init();
+  } else if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {
     init();
