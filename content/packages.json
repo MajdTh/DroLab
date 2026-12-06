@@ -1,0 +1,76 @@
+[
+  {
+    "name": "باقة السكري",
+    "badge": "الأكثر طلباً",
+    "featured": true,
+    "icon": "drop",
+    "price": "",
+    "oldPrice": "",
+    "description": "فحص متكامل لمتابعة السكري ومقاومة الإنسولين ووظائف الأعضاء.",
+    "tests": [
+      { "group": "دهون الجسم", "items": "Cholesterol – Triglycerides – HDL – LDL" },
+      { "group": "وظائف الكلى", "items": "Creatinine – Urea – Uric" },
+      { "group": "الزلال", "items": "Microalbuminuria" },
+      { "group": "سكر التراكمي", "items": "HbA1c" },
+      { "group": "سكر الصيام", "items": "FBS" },
+      { "group": "إنزيمات الكبد", "items": "AST – ALT" },
+      { "group": "الأنسولين", "items": "Insulin" },
+      { "group": "مقاومة الإنسولين", "items": "Insulin resistance" },
+      { "group": "فحص البول", "items": "Urine" }
+    ]
+  },
+  {
+    "name": "باقة الفحص الشامل",
+    "badge": "",
+    "featured": false,
+    "icon": "shield",
+    "price": "",
+    "oldPrice": "",
+    "description": "صورة عامة عن صحتك تشمل الدم والسكر والدهون والكبد والكلى.",
+    "tests": [
+      { "group": "صورة الدم الكاملة", "items": "CBC" },
+      { "group": "سكر الصيام", "items": "FBS" },
+      { "group": "السكر التراكمي", "items": "HbA1c" },
+      { "group": "دهون الجسم", "items": "Cholesterol – Triglycerides – HDL – LDL" },
+      { "group": "وظائف الكلى", "items": "Creatinine – Urea – Uric" },
+      { "group": "وظائف الكبد", "items": "AST – ALT" },
+      { "group": "الغدة الدرقية", "items": "TSH" },
+      { "group": "فحص البول", "items": "Urine" }
+    ]
+  },
+  {
+    "name": "باقة الغدة الدرقية",
+    "badge": "",
+    "featured": false,
+    "icon": "activity",
+    "price": "",
+    "oldPrice": "",
+    "description": "تقييم كامل لوظائف الغدة الدرقية ومتابعة الخمول أو النشاط.",
+    "tests": [
+      { "group": "هرمون الغدة المنشط", "items": "TSH" },
+      { "group": "هرمون T3 الحر", "items": "FT3" },
+      { "group": "هرمون T4 الحر", "items": "FT4" },
+      { "group": "أجسام مضادة للغدة", "items": "Anti-TPO" },
+      { "group": "صورة الدم الكاملة", "items": "CBC" },
+      { "group": "فيتامين د", "items": "Vitamin D" }
+    ]
+  },
+  {
+    "name": "باقة صحة المرأة",
+    "badge": "",
+    "featured": false,
+    "icon": "heart",
+    "price": "",
+    "oldPrice": "",
+    "description": "فحوصات مختارة بعناية لمتابعة الطاقة والحديد والفيتامينات.",
+    "tests": [
+      { "group": "صورة الدم الكاملة", "items": "CBC" },
+      { "group": "مخزون الحديد", "items": "Ferritin" },
+      { "group": "فيتامين د", "items": "Vitamin D" },
+      { "group": "فيتامين ب12", "items": "Vitamin B12" },
+      { "group": "هرمون الغدة", "items": "TSH" },
+      { "group": "الكالسيوم", "items": "Calcium" },
+      { "group": "فحص البول", "items": "Urine" }
+    ]
+  }
+]

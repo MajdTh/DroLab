@@ -1,0 +1,20 @@
+{
+  "active": true,
+  "eyebrow": "عرض هذا الشهر",
+  "title": "اطمن على سكرك!",
+  "subtitle": "باقة السكري المتكاملة",
+  "description": "تقييم شامل لمستويات السكر ومقاومة الإنسولين ووظائف الكلى والكبد والدهون، مع متابعة دقيقة تساعدك أنت وطبيبك على اتخاذ القرار الصحيح.",
+  "items": [
+    { "group": "دهون الجسم", "items": "Cholesterol – Triglycerides – HDL – LDL" },
+    { "group": "وظائف الكلى", "items": "Creatinine – Urea – Uric" },
+    { "group": "الزلال", "items": "Microalbuminuria" },
+    { "group": "سكر التراكمي", "items": "HbA1c" },
+    { "group": "سكر الصيام", "items": "FBS" },
+    { "group": "إنزيمات الكبد", "items": "AST – ALT" },
+    { "group": "الأنسولين", "items": "Insulin" },
+    { "group": "مقاومة الإنسولين", "items": "Insulin resistance" },
+    { "group": "فحص البول", "items": "Urine" }
+  ],
+  "cta": "احجز الباقة عبر واتساب",
+  "whatsappMessage": "مرحباً درو لاب، أرغب بحجز باقة السكري المتكاملة"
+}

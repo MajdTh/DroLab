@@ -1,0 +1,46 @@
+{
+  "timezone": "Asia/Amman",
+  "note": "نستقبلكم طوال أيام الأسبوع ما عدا الجمعة",
+  "days": {
+    "sunday": {
+      "closed": false,
+      "ranges": [
+        { "from": "08:15", "to": "22:00" }
+      ]
+    },
+    "monday": {
+      "closed": false,
+      "ranges": [
+        { "from": "08:15", "to": "22:00" }
+      ]
+    },
+    "tuesday": {
+      "closed": false,
+      "ranges": [
+        { "from": "08:15", "to": "22:00" }
+      ]
+    },
+    "wednesday": {
+      "closed": false,
+      "ranges": [
+        { "from": "08:15", "to": "22:00" }
+      ]
+    },
+    "thursday": {
+      "closed": false,
+      "ranges": [
+        { "from": "08:15", "to": "22:00" }
+      ]
+    },
+    "friday": {
+      "closed": true,
+      "ranges": []
+    },
+    "saturday": {
+      "closed": false,
+      "ranges": [
+        { "from": "08:15", "to": "22:00" }
+      ]
+    }
+  }
+}
