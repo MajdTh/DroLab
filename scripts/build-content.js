@@ -88,13 +88,13 @@ function buildHours(src) {
     const label = entry[1];
     const day = daysSrc[key];
     if (!day || typeof day !== "object") fail("content/hours.json is missing days." + key);
-    const ranges = normRanges(day.ranges, "days." + key + ".ranges");
-    const closed = Boolean(day.closed) || ranges.length === 0;
+    const closed = Boolean(day.closed);
+    const ranges = normRanges(closed ? [] : day.ranges, "days." + key + ".ranges");
     return {
       day: index,
       label: label,
-      closed: closed,
-      ranges: closed ? [] : ranges
+      closed: closed || ranges.length === 0,
+      ranges: closed || ranges.length === 0 ? [] : ranges
     };
   });
   return {
@@ -219,7 +219,7 @@ function main() {
   fs.writeFileSync(OUT, output, "utf8");
 
   let html = fs.readFileSync(INDEX, "utf8");
-  const tag = /(<script\s+src="assets\/js\/content-data\.js)(\?v=[^"]*)?(")/;
+  const tag = /(<script\s+src="assets\/js\/content-data\.js)(\?v=[^"]*)?(\")/;
   if (!tag.test(html)) {
     fail("index.html must load assets/js/content-data.js before main.js");
   }

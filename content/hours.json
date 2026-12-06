@@ -48,7 +48,8 @@
       ]
     },
     "friday": {
-      "closed": true
+      "closed": true,
+      "ranges": []
     },
     "saturday": {
       "closed": false,
