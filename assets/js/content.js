@@ -413,7 +413,8 @@
     subtitle: "العنوان الفرعي",
     description: "الوصف",
     cta: "زر الحجز",
-    whatsappMessage: "رسالة واتساب"
+    whatsappMessage: "رسالة واتساب",
+    count: "عدد الفحوصات"
   };
 
   var OFFER_MAP = keyMap(OFFER_KEYS);
@@ -454,8 +455,13 @@
       out.active = parseBool(found.active, out.active);
     }
     ["eyebrow", "title", "subtitle", "description", "cta", "whatsappMessage"].forEach(function (field) {
-      if (found[field]) out[field] = found[field];
+     if (found[field]) out[field] = found[field];
     });
+
+if (found.count !== undefined) {
+  var count = Number(found.count);
+  if (isFinite(count) && count >= 0 && Math.floor(count) === count) out.count = count;
+}
 
     if (headerIndex !== -1) {
       var items = testsFromRows(rows, headerIndex + 1);
