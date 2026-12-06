@@ -5,41 +5,58 @@
     "sunday": {
       "closed": false,
       "ranges": [
-        { "from": "08:15", "to": "22:00" }
+        {
+          "from": "08:15",
+          "to": "12:00"
+        }
       ]
     },
     "monday": {
       "closed": false,
       "ranges": [
-        { "from": "08:15", "to": "22:00" }
+        {
+          "from": "08:15",
+          "to": "22:00"
+        }
       ]
     },
     "tuesday": {
       "closed": false,
       "ranges": [
-        { "from": "08:15", "to": "22:00" }
+        {
+          "from": "08:15",
+          "to": "22:00"
+        }
       ]
     },
     "wednesday": {
       "closed": false,
       "ranges": [
-        { "from": "08:15", "to": "22:00" }
+        {
+          "from": "08:15",
+          "to": "22:00"
+        }
       ]
     },
     "thursday": {
       "closed": false,
       "ranges": [
-        { "from": "08:15", "to": "22:00" }
+        {
+          "from": "08:15",
+          "to": "22:00"
+        }
       ]
     },
     "friday": {
-      "closed": true,
-      "ranges": []
+      "closed": true
     },
     "saturday": {
       "closed": false,
       "ranges": [
-        { "from": "08:15", "to": "22:00" }
+        {
+          "from": "08:15",
+          "to": "22:00"
+        }
       ]
     }
   }
