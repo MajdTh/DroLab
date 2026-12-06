@@ -7,7 +7,7 @@
       "ranges": [
         {
           "from": "08:15",
-          "to": "12:00"
+          "to": "22:00"
         }
       ]
     },
@@ -48,8 +48,7 @@
       ]
     },
     "friday": {
-      "closed": true,
-      "ranges": []
+      "closed": true
     },
     "saturday": {
       "closed": false,
