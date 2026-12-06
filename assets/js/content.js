@@ -458,10 +458,10 @@
      if (found[field]) out[field] = found[field];
     });
 
-if (found.count !== undefined) {
-  var count = Number(found.count);
-  if (isFinite(count) && count >= 0 && Math.floor(count) === count) out.count = count;
-}
+    if (found.count !== undefined) {
+      var count = Number(found.count);
+      if (isFinite(count) && count >= 0 && Math.floor(count) === count) out.count = count;
+    }
 
     if (headerIndex !== -1) {
       var items = testsFromRows(rows, headerIndex + 1);
