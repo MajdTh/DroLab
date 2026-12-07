@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Amman",
-  "note": "نستقبلكم طوال أيام الأسبوع ما عدا الجمعة",
+  "note": "نستقبلكم طوال أيام الأسبوع",
   "days": {
     "sunday": {
       "closed": false,
