@@ -6,7 +6,7 @@
       "closed": false,
       "ranges": [
         {
-          "from": "08:15",
+          "from": "08:00",
           "to": "22:00"
         }
       ]
@@ -15,7 +15,7 @@
       "closed": false,
       "ranges": [
         {
-          "from": "08:15",
+          "from": "08:00",
           "to": "22:00"
         }
       ]
@@ -24,7 +24,7 @@
       "closed": false,
       "ranges": [
         {
-          "from": "08:15",
+          "from": "08:00",
           "to": "22:00"
         }
       ]
@@ -33,7 +33,7 @@
       "closed": false,
       "ranges": [
         {
-          "from": "08:15",
+          "from": "08:00",
           "to": "22:00"
         }
       ]
@@ -42,19 +42,25 @@
       "closed": false,
       "ranges": [
         {
-          "from": "08:15",
+          "from": "08:00",
           "to": "22:00"
         }
       ]
     },
     "friday": {
-      "closed": true
+      "closed": false,
+      "ranges": [
+        {
+          "from": "13:30",
+          "to": "18:00"
+        }
+      ]
     },
     "saturday": {
       "closed": false,
       "ranges": [
         {
-          "from": "08:15",
+          "from": "08:00",
           "to": "22:00"
         }
       ]
